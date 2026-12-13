@@ -2,5 +2,5 @@
 
 
 
-Project status: Initial planning
+Project status: Design in progress
 
