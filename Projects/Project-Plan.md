@@ -1,6 +1,3 @@
-\# VLSI Project Plan
+# VLSI Project Plan
 
-
-
-Project status: Testing in progress
-
+Project status: Design and testing in progress
